@@ -2,18 +2,23 @@
 // ma per i multipli di 3 stampi “Fizz” al posto del numero e per i multipli di 5 stampi Buzz.
 // Per i numeri che sono sia multipli di 3 che di 5 stampi FizzBuzz.
 
-
+// stabiliamo il loop
 for(let i = 1; i <= 100; i++) { 
+
+    // sistemiamo il caso piú specifico
     if (i % 3 === 0 && i % 5 === 0){
     console.log("FizzBuzz");
 
+    // e poi il resto dei casi
     } else if (i % 3 === 0) {
         console.log("Fizz");
 
     } else if (i % 5 === 0) {
         console.log("Buzz");
 
+    // infine stampiamo il loop senza casistiche
     } else {
         console.log(i);
+        
     }
 }
